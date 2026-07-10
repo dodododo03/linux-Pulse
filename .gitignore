@@ -1,0 +1,5 @@
+.venv/
+metrics.db
+__pycache__/
+alert.log
+
